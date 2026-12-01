@@ -174,7 +174,7 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;text-align:c
 <!-- LAGER 3 -->
 <section class="band st" id="s3" data-st="3"><div class="wrap">
  <div class="sh"><span class="no">3</span><h2>Parabel-Detektiv</h2><span class="lt">?</span></div>
- <p class="lead">Auf der Karte sind drei Wege eingezeichnet. Gib die Funktionsterme von G<sub>f</sub>, G<sub>g</sub> und G<sub>h</sub> in Scheitelform an. Deine Eingaben erscheinen gestrichelt im Bild, so siehst du sofort, ob sie passen.</p>
+ <p class="lead">Auf der Karte sind drei Wege eingezeichnet. Gib die Funktionsterme von G<sub>f</sub>, G<sub>g</sub> und G<sub>h</sub> in Scheitelpunktform an. Deine Eingaben erscheinen gestrichelt im Bild, so siehst du sofort, ob sie passen.</p>
  <svg class="fig" id="g3" role="img" aria-label="Koordinatensystem mit drei Parabeln"></svg>
  <div class="legend"><span><i style="color:var(--c1)"></i>dein f</span><span><i style="color:var(--c2)"></i>dein g</span><span><i style="color:var(--c3)"></i>dein h</span></div>
 
@@ -197,16 +197,16 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;text-align:c
   <div class="row"><button class="chk">Prüfen</button><button class="tip">Tipp</button><button class="sb">Lösung</button></div>
  </div>
 
- <div class="disc"><b>Entdeckung:</b> In der Scheitelform f(x) = a(x − d)² + e liest du den Scheitel S(d | e) direkt ab. Vorsicht: (x + 2)² bedeutet d = −2. Den Faktor a findest du, indem du einen weiteren Punkt des Graphen einsetzt.</div>
+ <div class="disc"><b>Entdeckung:</b> In der Scheitelpunktform f(x) = a(x − d)² + e liest du den Scheitel S(d | e) direkt ab. Vorsicht: (x + 2)² bedeutet d = −2. Den Faktor a findest du, indem du einen weiteren Punkt des Graphen einsetzt.</div>
 </div></section>
 
 <!-- LAGER 4 -->
 <section class="band st" id="s4" data-st="4"><div class="wrap">
  <div class="sh"><span class="no">4</span><h2>Parabel-Baukasten</h2><span class="lt">?</span></div>
- <p class="lead">Jetzt baust du selbst Parabeln: Du beschreibst zuerst eine in Worten und stellst danach eine aus Hinweisen auf.</p>
+ <p class="lead">Jetzt baust du selbst Parabeln: Zuerst beschreibst du eine in Worten, dann bringst du einen Funktionsterm mit quadratischer Ergänzung in Scheitelpunktform.</p>
 
  <div class="task" id="t4b">
-  <h3>b) Beschreibe, wie p(x) = 0,5(x + 2)² − 1 aus der Normalparabel hervorgeht</h3>
+  <h3>a) Beschreibe, wie p(x) = 0,5(x + 2)² − 1 aus der Normalparabel hervorgeht</h3>
   <div class="ans">Die Normalparabel wird um <input type="text" id="b4dx" aria-label="Verschiebung in x-Richtung"> nach <select id="b4xd" aria-label="Richtung"><option value="">…</option><option>links</option><option>rechts</option></select></div>
   <div class="ans">und um <input type="text" id="b4dy" aria-label="Verschiebung in y-Richtung"> nach <select id="b4yd" aria-label="Richtung"><option value="">…</option><option>oben</option><option>unten</option></select> verschoben,</div>
   <div class="ans">mit dem Faktor <input type="text" id="b4k" aria-label="Faktor"> <select id="b4ka" aria-label="gestreckt oder gestaucht"><option value="">…</option><option>gestreckt</option><option>gestaucht</option></select> und ist nach <select id="b4o" aria-label="Öffnung"><option value="">…</option><option>oben</option><option>unten</option></select> geöffnet.</div>
@@ -215,17 +215,18 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;text-align:c
   <div class="row"><button class="chk">Prüfen</button><button class="tip">Tipp</button><button class="sb">Lösung</button></div>
  </div>
 
- <div class="task" id="t4c">
-  <h3>c) Bestimme den Funktionsterm der Parabel p</h3>
-  <p style="margin:0 0 8px">Die Symmetrieachse liegt bei x = −1, die Parabel schneidet die x-Achse bei 2. Sie ist um den Faktor 2 gestreckt und nach unten geöffnet. <b>Tippe in der Skizze auf die x-Achse</b>, um die zweite Nullstelle zu markieren.</p>
-  <svg class="fig" id="g4c" role="img" aria-label="Skizze mit Symmetrieachse und Nullstelle" style="cursor:crosshair"></svg>
-  <div class="ans">Zweite Nullstelle: x₂ = <input type="text" id="c4x" aria-label="zweite Nullstelle"></div>
-  <div class="ans">p(x) = <input type="text" id="c4a" aria-label="Faktor a"> · (x − 2) · (x − x₂)</div>
-  <div class="ans">Scheitelform: p(x) = a · (x + 1)² + <input type="text" id="c4e" aria-label="y-Koordinate des Scheitels"></div>
+ <div class="task" id="t4q">
+  <h3>b) Bringe f(x) = −3x² + 15x − 9 mit quadratischer Ergänzung in die Scheitelpunktform</h3>
+  <p style="margin:0 0 8px">Führe die quadratische Ergänzung in deinem Heft durch. Trage dann dein Ergebnis ein.</p>
+  <div class="ans">f(x) = <input type="text" id="qa" aria-label="Faktor a" placeholder="a"> · (x − <input type="text" id="qd" aria-label="d" placeholder="d">)² + <input type="text" id="qe" aria-label="e" placeholder="e" class="w"></div>
+  <div class="ans">Scheitelpunkt: S( <input type="text" id="qsx" aria-label="x-Koordinate des Scheitelpunkts"> | <input type="text" id="qsy" aria-label="y-Koordinate des Scheitelpunkts" class="w"> )</div>
+  <div id="q4fig" hidden>
+  <svg class="fig" id="g4q" role="img" aria-label="Graph von f mit Scheitelpunkt"></svg>
+  </div>
   <div class="row"><button class="chk">Prüfen</button><button class="tip">Tipp</button><button class="sb">Lösung</button></div>
  </div>
 
- <div class="disc"><b>Entdeckung:</b> Bei |a| &gt; 1 ist die Parabel gestreckt (schmaler), bei 0 &lt; |a| &lt; 1 gestaucht (breiter). Ist a &lt; 0, ist sie nach unten geöffnet. Nullstellen liegen symmetrisch zur Achse. Mit der Nullstellenform p(x) = a(x − x₁)(x − x₂) kommst du schnell zum Term.</div>
+ <div class="disc"><b>Entdeckung:</b> Bei |a| &gt; 1 ist die Parabel gestreckt (schmaler), bei 0 &lt; |a| &lt; 1 gestaucht (breiter). Ist a &lt; 0, ist sie nach unten geöffnet. Quadratische Ergänzung: Klammere a aus, addiere und subtrahiere das Quadrat der halben Zahl vor x, bilde das Binom und multipliziere wieder aus.</div>
 </div></section>
 
 <!-- LAGER 5 -->
@@ -288,6 +289,7 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;text-align:c
    <li>rationale und irrationale Zahlen unterscheiden</li>
    <li>Funktionsterme von Parabeln aus dem Graphen ablesen (Scheitel + Punkt)</li>
    <li>Verschiebung, Streckung/Stauchung und Öffnung einer Parabel beschreiben</li>
+   <li>einen Funktionsterm mit quadratischer Ergänzung in Scheitelpunktform bringen</li>
    <li>Nullstellen mit der Lösungsformel berechnen und mit der Diskriminante argumentieren</li>
    <li>Geradengleichungen aus zwei Punkten aufstellen und Parallelen angeben</li>
   </ul>
@@ -300,7 +302,7 @@ footer{padding:24px max(5vw,16px);color:var(--muted);font-size:14px;text-align:c
 {
 const $=id=>document.getElementById(id);
 const WORD="GIPFEL";
-const ST={1:["t1a","t1b","t1c"],2:["t2a"],3:["t3f","t3g","t3h"],4:["t4b","t4c"],5:["t5a","t5b"],6:["t6g","t6f"]};
+const ST={1:["t1a","t1b","t1c"],2:["t2a"],3:["t3f","t3g","t3h"],4:["t4b","t4q"],5:["t5a","t5b"],6:["t6g","t6f"]};
 const KEY="expedition-parabelgipfel-v1";
 let S={v:{},done:[]};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v)S=s}catch(e){}
@@ -382,13 +384,9 @@ function draw4b(){const P=plot($("g4b"),{x0:-6,x1:4,y0:-3,y1:6,ux:44,uy:40});let
  const dx=num("b4dx"),dy=num("b4dy"),k=num("b4k"),xd=$("b4xd").value,yd=$("b4yd").value,ka=$("b4ka").value,o=$("b4o").value;
  if([dx,dy,k].every(isFinite)&&xd&&yd&&o){const d=xd==="links"?-dx:dx,e=yd==="unten"?-dy:dy,a=(o==="unten"?-1:1)*k;s+=P.curve(x=>a*(x-d)**2+e,"fa")}
  $("g4b").innerHTML=s}
-let P4c;
-function draw4c(){P4c=plot($("g4c"),{x0:-6,x1:4,y0:-4,y1:20,ux:44,uy:14,gy:2,ly:4});const P=P4c;let s=P.base;
- s+=P.vline(-1,"ka")+`<text class="lb" x="${P.X(-1)+6}" y="${P.Y(19)}">x = −1</text>`+P.pt(2,0,"N₁",6,-10);
- const x2=num("c4x"),a=num("c4a");
- if(isFinite(x2))s+=`<circle cx="${P.X(x2)}" cy="${P.Y(0)}" r="7" fill="none" stroke="var(--c1)" stroke-width="3"/>`;
- if(isFinite(x2)&&isFinite(a))s+=P.curve(x=>a*(x-2)*(x-x2),"fa");
- $("g4c").innerHTML=s}
+function draw4q(){const on=S.done.includes("t4q");$("q4fig").hidden=!on;if(!on)return;
+ const P=plot($("g4q"),{x0:-1,x1:6,y0:-10,y1:12,ux:52,uy:16,gy:2,ly:4});
+ $("g4q").innerHTML=P.base+P.curve(x=>-3*x*x+15*x-9,"fa")+P.pt(2.5,9.75,"S(2,5 | 9,75)",10,-6)}
 function draw5(){const b=parseFloat($("b5").value),D=b*b-36,n=D>0?2:D===0?1:0;
  $("l5").innerHTML=`b = ${fmt(b)} &nbsp;·&nbsp; D = b² − 36 = ${fmt(D)} &nbsp;·&nbsp; <b>${n===0?"keine Nullstelle":n===1?"genau eine Nullstelle":"zwei Nullstellen"}</b>`;
  const P=plot($("g5"),{x0:-8,x1:8,y0:-24,y1:18,ux:30,uy:7,gy:2,ly:6,lx:2});
@@ -439,11 +437,19 @@ const CH={
   if(ka!=="gestaucht")return[0,"Ein Faktor zwischen 0 und 1 macht die Parabel breiter. Wie heißt das?"];
   if(o!=="oben")return[0,"Der Faktor 0,5 ist positiv. In welche Richtung ist die Parabel dann geöffnet?"];
   return[1,"Perfekt beschrieben! Der Scheitel liegt bei S(−2 | −1)."]},
- t4c(){const x2=num("c4x"),a=num("c4a"),e=num("c4e");
-  if(!eq(x2,-4))return[0,"Die zweite Nullstelle stimmt noch nicht. 2 liegt 3 Einheiten rechts von der Achse x = −1."];
-  if(!isFinite(a)||!eq(a,-2))return[0,eq(a,2)?"Die Parabel ist nach unten geöffnet. Welches Vorzeichen hat a dann?":"Nullstelle richtig! Welcher Faktor a passt zu „Faktor 2, nach unten geöffnet“?"];
-  if(!eq(e,18))return[0,"Fast fertig! Setze x = −1 in die Nullstellenform ein: −2 · (−1 − 2) · (−1 + 4)."];
-  return[1,"Richtig: p(x) = −2(x − 2)(x + 4) = −2(x + 1)² + 18"]},
+ t4q(){const[a,d,e,sx,sy]=["qa","qd","qe","qsx","qsy"].map(num);
+  if(![a,d,e].every(isFinite))return[0,"Trage deine Scheitelpunktform vollständig ein (Kommazahlen wie 2,5 oder Brüche wie 5/2)."];
+  if(!eq(a,-3))return[0,"Der Faktor vor der Klammer stimmt nicht. Welche Zahl hast du am Anfang ausgeklammert?"];
+  if(eq(d,-2.5))return[0,"Prüfe das Vorzeichen in der Klammer: Nach dem Ausklammern steht x² − 5x da."];
+  if(eq(d,5)||eq(e,66))return[0,"Prüfe deine quadratische Ergänzung: Es ist das Quadrat der halben Zahl vor x."];
+  if(!eq(d,2.5))return[0,"d stimmt noch nicht. Kontrolliere das Ausklammern und die quadratische Ergänzung."];
+  if(eq(e,-15.25))return[0,"d stimmt! Hast du beim Ausmultiplizieren vergessen, die abgezogene Zahl mit −3 zu multiplizieren?"];
+  if(eq(e,-27.75))return[0,"d stimmt! Achte beim Ausmultiplizieren auf das Vorzeichen: Minus mal Minus …"];
+  if(eq(e,18.75))return[0,"d stimmt! Fast: Das − 9 vom Anfang hast du vergessen."];
+  if(!eq(e,9.75))return[0,"d stimmt! e noch nicht. Kontrolliere das Ausmultiplizieren und Zusammenfassen."];
+  if(!isFinite(sx)||!isFinite(sy))return[0,"Die Scheitelpunktform stimmt! Gib jetzt noch den Scheitelpunkt an."];
+  if(!(eq(sx,2.5)&&eq(sy,9.75)))return[0,eq(sx,-2.5)?"Vorsicht: Aus (x − 2,5)² liest du x = +2,5 ab.":"Lies den Scheitelpunkt S(d | e) aus deiner Scheitelpunktform ab."];
+  return[1,"Richtig: f(x) = −3(x − 2,5)² + 9,75 mit S(2,5 | 9,75)"]},
  t5a(){const D=num("a5d"),a=num("a5x1"),b=num("a5x2");
   if(!eq(D,36))return[0,isFinite(D)&&eq(D,-28)?"Vorsicht: −4 · (−1) · 8 = +32, also D = 4 + 32.":"Die Diskriminante stimmt noch nicht: D = b² − 4ac mit a = −1, b = 2, c = 8."];
   const s=[a,b].sort((p,q)=>p-q);if(!(eq(s[0],-2)&&eq(s[1],4)))return[0,"D stimmt! Setze jetzt in x = (−b ± √D) / (2a) ein. Achtung: 2a = −2."];
@@ -475,8 +481,8 @@ const TX={
  t3h:{t:["Lies zuerst den Scheitel S(d | e) ab.","Nimm die Nullstelle P(5 | 0) als Punkt."],s:`S(1 | 4), P(5 | 0): 0 = a · 4² + 4 ⇒ a = −¼ ⇒ <b>h(x) = −¼(x − 1)² + 4</b>`},
  t4b:{t:["Vergleiche mit a(x − d)² + e: Hier ist a = 0,5, d = −2 und e = −1.","(x + 2)² wird null bei x = −2, das bedeutet eine Verschiebung nach links."],
   s:`Die Normalparabel wird um <b>2 nach links</b> und um <b>1 nach unten</b> verschoben, mit dem Faktor <b>0,5 gestaucht</b> (breiter) und ist <b>nach oben</b> geöffnet. Scheitel S(−2 | −1).`},
- t4c:{t:["Die Nullstellen liegen spiegelbildlich zur Achse x = −1. Tippe auf die x-Achse.","Nach unten geöffnet und Faktor 2 ⇒ a = −2.","Der Scheitel liegt auf der Achse: Berechne p(−1)."],
-  s:`<p>N₁(2 | 0) liegt 3 rechts von x = −1 ⇒ N₂ liegt 3 links: <b>x₂ = −4</b>.</p><p>Nach unten geöffnet, Faktor 2 ⇒ a = −2 ⇒ <b>p(x) = −2(x − 2)(x + 4)</b></p><p>p(−1) = −2 · (−3) · 3 = 18 ⇒ <b>p(x) = −2(x + 1)² + 18</b></p>`},
+ t4q:{t:["Klammere zuerst −3 aus.","Ergänze in der Klammer das Quadrat der halben Zahl vor x und ziehe es gleich wieder ab.","Verwende die binomische Formel und multipliziere die −3 wieder aus. Achte dabei auf die Vorzeichen."],
+  s:`<p>f(x) = −3x² + 15x − 9</p><p>= −3 · (x² − 5x) − 9</p><p>= −3 · (x² − 5x + 6,25 − 6,25) − 9</p><p>= −3 · ((x − 2,5)² − 6,25) − 9</p><p>= −3 · (x − 2,5)² + 18,75 − 9</p><p>= <b>−3 · (x − 2,5)² + 9,75</b> &nbsp;⇒ Scheitelpunkt <b>S(2,5 | 9,75)</b></p>`},
  t5a:{t:["Setze p(x) = 0 und nutze die Lösungsformel mit a = −1, b = 2, c = 8.","D = b² − 4ac. Vorsicht mit den Vorzeichen: −4 · (−1) · 8 = +32."],
   s:`D = 2² − 4 · (−1) · 8 = 36; x = (−2 ± 6) / (−2) ⇒ <b>x₁ = −2, x₂ = 4</b>`},
  t5b:{t:["Probiere mit dem Regler, für welche b die Parabel die x-Achse nicht trifft.","Keine Nullstelle ⇔ D &lt; 0. Hier ist D = b² − 4 · (−1) · (−9)."],
@@ -488,7 +494,7 @@ const TX={
 };
 
 /* ---------- Ablauf ---------- */
-function redraw(){draw3();draw4b();draw4c();draw5();draw6()}
+function redraw(){draw3();draw4b();draw4q();draw5();draw6()}
 function stations(){let n=0;
  for(const k in ST){const ok=ST[k].every(t=>S.done.includes(t));if(ok)n++;$("s"+k).classList.toggle("solved",ok);$("s"+k).querySelector(".lt").textContent=ok?WORD[k-1]:"?"}
  $("word").innerHTML=[...WORD].map((c,i)=>{const ok=ST[i+1].every(t=>S.done.includes(t));return`<span class="${ok?"got":""}">${ok?c:"?"}</span>`}).join("");
@@ -496,7 +502,7 @@ function stations(){let n=0;
 function check(id,quiet){const t=$(id),[ok,msg]=CH[id](),fb=t.querySelector(".fb");
  fb.className="fb "+(ok?"ok":"no");fb.textContent=msg;t.classList.toggle("done",!!ok);
  if(ok&&!S.done.includes(id))S.done.push(id);if(!ok&&!quiet)S.done=S.done.filter(x=>x!==id);
- save();stations()}
+ save();stations();draw4q()}
 document.querySelectorAll(".task").forEach(t=>{const id=t.id;
  t.insertAdjacentHTML("beforeend",`<div class="fb" aria-live="polite"></div><ol class="tips"></ol><div class="sol" hidden></div>`);
  t.querySelector(".chk").addEventListener("click",()=>check(id));
@@ -513,9 +519,6 @@ document.addEventListener("input",e=>{const el=e.target;
  if(el.type==="radio")S.v["r:"+el.name]=el.value;else if(el.id&&el.id!=="wort")S.v[el.id]=el.value;
  save();redraw()});
 document.addEventListener("change",e=>{if(e.target.tagName==="SELECT"){S.v[e.target.id]=e.target.value;save();redraw()}});
-$("g4c").addEventListener("click",e=>{const svg=$("g4c"),pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;
- const p=pt.matrixTransform(svg.getScreenCTM().inverse());const x=Math.round(P4c.ix(p.x));
- if(x>=-6&&x<=4){$("c4x").value=String(x).replace("-","−");S.v.c4x=$("c4x").value;save();redraw()}});
 $("wortbtn").addEventListener("click",()=>{const w=$("wort").value.trim().toUpperCase(),fb=$("wortfb");
  const all=Object.values(ST).flat().every(t=>S.done.includes(t));
  if(w===WORD&&all){fb.className="fb ok";fb.textContent="Eingetragen! Willkommen auf dem Gipfel.";$("win").classList.add("on");S.win=true;save();drawMountain()}
